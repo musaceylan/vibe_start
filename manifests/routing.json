@@ -3,6 +3,7 @@
   "profileThreshold": 2,
   "capabilityThreshold": 2,
   "profiles": {
+    "gamedev": {"weight":4,"patterns":["\\bgodot\\b","\\bgdscript\\b","\\bgdshader\\b","\\b(video ?)?games?\\b","\\bblender\\b","\\bglb\\b","\\bgltf\\b"]},
     "frontend": {"weight":3,"patterns":["frontend","react","next.js","nextjs","landing","ui\\b","ux\\b","css","tailwind","animation","framer","gsap","webgl","storybook"]},
     "ai-ml": {"weight":3,"patterns":["\\brag\\b","llm","embedding","mlops","inference","fine.?tun","model eval","prompt eval","deep.?eval","promptfoo","mlflow"]},
     "cpp": {"weight":3,"patterns":["c\\+\\+","cmake","embedded","automotive","clang","conan","vcpkg","cuda"]},
@@ -10,6 +11,7 @@
     "backend": {"weight":3,"patterns":["backend","api\\b","database","queue","microservice","server","grpc","kafka"]}
   },
   "capabilities": {
+    "gamedev": {"weight":4,"patterns":["\\bgodot\\b","\\bgdscript\\b","\\bgdshader\\b","\\b(video ?)?games?\\b","\\bblender\\b","\\bglb\\b","\\bgltf\\b"]},
     "frontend": {"weight":3,"patterns":["frontend","react","next","landing","ui\\b","ux\\b","css","tailwind","component","design system"]},
     "testing": {"weight":2,"patterns":["test","e2e","integration","unit test","visual regression","playwright","storybook"]},
     "security": {"weight":3,"patterns":["security","auth","secret","permission","vulnerab","threat","compliance","sast"]},
@@ -27,6 +29,9 @@
     "documentation": {"weight":2,"patterns":["documentation","docs","knowledge base","local search"]}
   },
   "specialists": {
+    "laurentvv/godot-skill-quality": {"weight":4,"patterns":["\\bgodot\\b.{0,120}(light|visual|look|flat|washed|shader|grass|foliage|fog|design|graphics|slow|fps)","(light|visual|look|flat|washed|shader|grass|foliage|fog|design|graphics|slow|fps).{0,120}\\bgodot\\b"]},
+    "majidmanzarpour/blender-game-skills": {"weight":4,"patterns":["\\bblender\\b","\\bmodel sheet\\b","image.?to.?3d","\\b(rigged|textured)\\b.{0,40}\\b(glb|gltf|model|character)\\b"]},
+    "gamedev-skills/awesome-gamedev-agent-skills": {"weight":4,"patterns":["\\bgame feel\\b","\\bjuice\\b","\\bgodot\\b.{0,120}(animation|particle|sparkle|effect)","(animation|particle|sparkle|effect).{0,120}\\bgodot\\b"]},
     "greensock/gsap-skills": {"weight":4,"patterns":["\\bgsap\\b","scrolltrigger","scroll trigger","timeline animation"]},
     "AgriciDaniel/claude-seo": {"weight":4,"patterns":["\\bseo\\b","\\bgeo\\b","\\baeo\\b","schema markup","search ranking"]},
     "pbakaus/impeccable": {"weight":4,"patterns":["design audit","ui audit","polish ui","frontend audit","accessibility audit","responsive audit"]},

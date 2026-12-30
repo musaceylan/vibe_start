@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
   "cases": [
+    {"task":"improve the visual design of the Godot 3D game, lighting and characters","profile":"gamedev","capabilities":["gamedev"],"specialists":["laurentvv/godot-skill-quality"]},
+    {"task":"make a textured rigged glb character in Blender for the game","profile":"gamedev","capabilities":["gamedev"],"specialists":["majidmanzarpour/blender-game-skills"]},
+    {"task":"add dust and sparkle particles to the Godot game","profile":"gamedev","capabilities":["gamedev"],"specialists":["gamedev-skills/awesome-gamedev-agent-skills"]},
     {"task":"fix a backend API bug","profile":"backend","capabilities":["backend","debugging","testing"],"specialists":[]},
     {"task":"redesign the Next.js landing page with GSAP and Playwright visual regression","profile":"frontend","capabilities":["frontend","testing"],"specialists":["greensock/gsap-skills","microsoft/playwright"]},
     {"task":"audit the Next.js landing page for SEO and accessibility","profile":"frontend","capabilities":["frontend","marketing"],"specialists":["AgriciDaniel/claude-seo"]},

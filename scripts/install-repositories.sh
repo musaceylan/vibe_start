@@ -10,7 +10,7 @@ while (($#)); do
   esac
   shift
 done
-case "$PROFILE" in safe|minimal|frontend|backend|ai-ml|cpp|security|full) ;; *) echo "bad profile: $PROFILE" >&2; exit 2;; esac
+case "$PROFILE" in safe|minimal|frontend|gamedev|backend|ai-ml|cpp|security|full) ;; *) echo "bad profile: $PROFILE" >&2; exit 2;; esac
 mkdir -p "$DEST"
 python3 - "$ROOT/manifests/repositories.lock.json" "$DEST" "$PROFILE" <<'PY_INNER'
 import json, pathlib, re, subprocess, sys

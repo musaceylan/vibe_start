@@ -85,6 +85,11 @@ def main() -> int:
     add_if(build_systems, "conanfile.py" in files or "conanfile.txt" in files, "conan")
     add_if(build_systems, "vcpkg.json" in files, "vcpkg")
 
+    if "project.godot" in files:
+        add_if(languages, True, "gdscript")
+        add_if(frameworks, True, "godot")
+        add_if(test_systems, (project / "addons/gut").is_dir(), "gut")
+
     add_if(infrastructure, "Dockerfile" in files, "docker")
     add_if(infrastructure, "docker-compose.yml" in files or "compose.yml" in files, "docker-compose")
     add_if(infrastructure, any(project.glob("*.tf")), "terraform")
@@ -93,7 +98,9 @@ def main() -> int:
     frontend_markers = {"next.js", "react", "vue", "svelte", "angular", "react-native", "expo"}
     ml_markers = {"pytorch", "tensorflow", "huggingface-transformers", "mlflow", "langchain", "llama-index"}
     backend_markers = {"fastapi", "django", "flask"}
-    if ml_markers.intersection(frameworks):
+    if "godot" in frameworks:
+        detected_profile = "gamedev"
+    elif ml_markers.intersection(frameworks):
         detected_profile = "ai-ml"
     elif frontend_markers.intersection(frameworks):
         detected_profile = "frontend"
