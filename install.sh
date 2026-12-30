@@ -11,7 +11,7 @@ while (($#)); do
   esac
   shift
 done
-case "$PROFILE" in safe|full|minimal|frontend|backend|ai-ml|cpp|security) ;; *) echo bad-profile >&2; exit 2;; esac
+case "$PROFILE" in safe|full|minimal|frontend|gamedev|backend|ai-ml|cpp|security) ;; *) echo bad-profile >&2; exit 2;; esac
 DEST="${VIBE_HOME:-$HOME/.vibe}"
 echo "vibe_start -> $DEST (profile=$PROFILE dry_run=$DRY)"
 if ((DRY)); then

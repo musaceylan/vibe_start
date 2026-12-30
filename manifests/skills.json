@@ -11,6 +11,14 @@
     {"source":"nextlevelbuilder/ui-ux-pro-max-skill","skill":".claude/skills/ui-ux-pro-max","scope":["frontend"]}
   ],
   "portableSkills": [
+    {"name":"godot-lighting-environment","source":"laurentvv/godot-skill-quality","path":"skills/godot-lighting-environment","profiles":["gamedev","full"]},
+    {"name":"godot-vegetation-shaders","source":"laurentvv/godot-skill-quality","path":"skills/godot-vegetation-shaders","profiles":["gamedev","full"]},
+    {"name":"godot-lights-camera-post","source":"laurentvv/godot-skill-quality","path":"skills/godot-lights-camera-post","profiles":["gamedev","full"]},
+    {"name":"godot-render-performance","source":"laurentvv/godot-skill-quality","path":"skills/godot-render-performance","profiles":["gamedev","full"]},
+    {"name":"blender-image-to-3d","source":"majidmanzarpour/blender-game-skills","path":"skills/blender-image-to-3d","profiles":["gamedev","full"]},
+    {"name":"game-visuals","source":"gamedev-skills/awesome-gamedev-agent-skills","path":"skills/disciplines/game-visuals","profiles":["gamedev","full"]},
+    {"name":"game-feel","source":"gamedev-skills/awesome-gamedev-agent-skills","path":"skills/disciplines/game-feel","profiles":["gamedev","full"]},
+    {"name":"godot-animation","source":"gamedev-skills/awesome-gamedev-agent-skills","path":"skills/godot/godot-animation","profiles":["gamedev","full"]},
     {"name":"anthropic-frontend-design","source":"anthropics/skills","path":"skills/frontend-design","profiles":["frontend","full"]},
     {"name":"ui-ux-pro-max","source":"nextlevelbuilder/ui-ux-pro-max-skill","path":".claude/skills/ui-ux-pro-max","profiles":["frontend","full"]},
     {"name":"taste-skill","source":"Leonxlnx/taste-skill","path":"skills/taste-skill","profiles":["frontend","full"],"note":"v2 experimental; specialized variants remain on-demand"},
@@ -37,6 +45,9 @@
   ],
   "providerCatalogs": ["anthropics/claude-plugins-official"],
   "sources": [
+    "laurentvv/godot-skill-quality",
+    "majidmanzarpour/blender-game-skills",
+    "gamedev-skills/awesome-gamedev-agent-skills",
     "vercel-labs/agent-skills",
     "trailofbits/skills",
     "nextlevelbuilder/ui-ux-pro-max-skill",

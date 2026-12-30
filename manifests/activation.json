@@ -8,6 +8,9 @@
     "frontend-create": ["anthropics/frontend-design", "nextlevelbuilder/ui-ux-pro-max-skill"],
     "frontend-taste": ["Leonxlnx/taste-skill"],
     "frontend-motion": ["greensock/gsap-skills"],
+    "game-render-quality": ["laurentvv/godot-skill-quality"],
+    "game-asset-modeling": ["majidmanzarpour/blender-game-skills"],
+    "game-feel-animation": ["gamedev-skills/awesome-gamedev-agent-skills"],
     "frontend-qa": ["pbakaus/impeccable", "microsoft/playwright"],
     "browser-debug": ["ChromeDevTools/chrome-devtools-mcp"],
     "seo-geo-aeo": ["AgriciDaniel/claude-seo"],
@@ -31,6 +34,9 @@
     "formal-verification-research": ["google-deepmind/code-verification"]
   },
   "activation": {
+    "laurentvv/godot-skill-quality": {"mode":"task-specialist","reason":"measured Godot 4.7 look and cost guidance; mostly Forward+, so check each step against the project renderer"},
+    "majidmanzarpour/blender-game-skills": {"mode":"task-specialist","reason":"gated modeling with measured comparison to the reference; needs Blender 4.2+"},
+    "gamedev-skills/awesome-gamedev-agent-skills": {"mode":"skills-only-on-demand","reason":"game-visuals, game-feel and godot-animation only; its router stays off because vibe_start owns routing"},
     "affaan-m/ECC": {"mode":"reference-selective","reason":"extract isolated skills/procedures; do not install full harness under Hermes"},
     "mksglu/context-mode": {"mode":"benchmark-opt-in","reason":"valuable tool-output offload and continuity, but hooks/MCP can alter routing"},
     "pbakaus/impeccable": {"mode":"task-specialist","reason":"use deterministic UI audit/verification; not another always-on design philosophy"},
@@ -65,6 +71,12 @@
       "exception": "controlled benchmark"
     }
   ],
+  "gamePipeline": {
+    "light": ["laurentvv/godot-skill-quality:godot-lighting-environment"],
+    "model": ["majidmanzarpour/blender-game-skills:blender-image-to-3d"],
+    "animate": ["gamedev-skills/awesome-gamedev-agent-skills:godot-animation", "gamedev-skills/awesome-gamedev-agent-skills:game-feel"],
+    "verify": ["same-camera before/after/reference frames", "human image approval", "project-native-tests"]
+  },
   "frontendPipeline": {
     "create": ["anthropics/frontend-design", "nextlevelbuilder/ui-ux-pro-max-skill", "Leonxlnx/taste-skill"],
     "animate": ["greensock/gsap-skills"],

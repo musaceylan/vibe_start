@@ -3,6 +3,9 @@
   "generatedAt": "2026-11-19",
   "policy": "install=true requires an exact 40-char commit pin and installProfiles; reference/candidate/benchmark entries are never auto-installed",
   "repositories": [
+    {"repository":"laurentvv/godot-skill-quality","category":"gamedev","status":"active-specialist","commit":"2d5837e199f3dbb9019382f254abc106010db5c3","install":true,"installProfiles":["gamedev","full"],"loadPolicy":"task-scoped:skills/godot-*; check-renderer-first"},
+    {"repository":"majidmanzarpour/blender-game-skills","category":"gamedev","status":"active-specialist","commit":"f5a1a73aad4a75911185df76dcafd60b1a506c6d","install":true,"installProfiles":["gamedev","full"],"loadPolicy":"task-scoped:skills/blender-image-to-3d; blender>=4.2"},
+    {"repository":"gamedev-skills/awesome-gamedev-agent-skills","category":"gamedev","status":"active-specialist","commit":"87a50afff22be42be0deb8f60c85fac1189794e4","install":true,"installProfiles":["gamedev","full"],"loadPolicy":"individual-skills-only; never-its-router"},
     {"repository":"NVIDIA/SkillSpector","category":"security","status":"candidate","commit":null,"install":false,"loadPolicy":"benchmark-first"},
     {"repository":"agentskills/agentskills","category":"skills","status":"candidate","commit":null,"install":false,"loadPolicy":"on-demand"},
     {"repository":"microsoft/waza","category":"testing","status":"candidate","commit":null,"install":false,"loadPolicy":"benchmark-first"},

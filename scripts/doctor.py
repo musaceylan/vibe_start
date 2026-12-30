@@ -27,7 +27,7 @@ if errors:
     print("FAIL\n" + "\n".join(errors))
     raise SystemExit(1)
 
-allowed_profiles = {"safe", "minimal", "frontend", "backend", "ai-ml", "cpp", "security", "full"}
+allowed_profiles = {"safe", "minimal", "frontend", "gamedev", "backend", "ai-ml", "cpp", "security", "full"}
 lock = parsed["repositories.lock.json"]
 repos = lock.get("repositories", [])
 repo_names = [entry.get("repository") for entry in repos]
